@@ -8,6 +8,31 @@
   An offline Android class schedule, assignment, and exam tracker with native home screen widgets.
 </p>
 
+<p align="center">
+  <a href="https://github.com/tamimrijan/Cadence/releases/latest">
+    <img src="https://img.shields.io/badge/Download_APK-v1.3.0-18181B?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/tamimrijan/Cadence/releases">
+    <img src="https://img.shields.io/badge/Releases-GitHub-ECECE8?style=for-the-badge&logo=github&logoColor=18181B" alt="All Releases" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-8.0%2B-27272A?style=flat-square" alt="Android 8.0+" />
+  <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-27272A?style=flat-square" alt="Kotlin Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Offline-Zero_Trackers-15803D?style=flat-square" alt="100% Offline" />
+  <img src="https://img.shields.io/badge/License-MIT-27272A?style=flat-square" alt="MIT License" />
+</p>
+
+<p align="center">
+  <a href="#key-features">Features</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#setup-and-installation">Build</a> ·
+  <a href="docs/ARCHITECTURE.md">Architecture</a> ·
+  <a href="PRIVACY.md">Privacy</a>
+</p>
+
 ## Overview
 
 Cadence is built for university students who want a fast, private planner that works completely offline. Instead of burying deadlines inside menus or requiring an account, the app opens straight to what is due next, today's classes, and how much time is left before each deadline.
