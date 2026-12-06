@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="widget_small_label">Next Deadline (Small)</string>
+    <string name="widget_small_desc">Shows your nearest upcoming or overdue academic task with a live countdown.</string>
+    <string name="widget_medium_label">Upcoming Tasks (Medium)</string>
+    <string name="widget_medium_desc">Shows your next 3 assignments, quizzes, or exams with quick completion.</string>
+    <string name="widget_large_label">Academic Overview (Large)</string>
+    <string name="widget_large_desc">Shows today\'s classes, next deadline countdown, upcoming tasks, and quick add.</string>
+</resources>

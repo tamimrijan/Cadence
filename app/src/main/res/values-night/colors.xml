@@ -1,0 +1,14 @@
+<resources>
+    <color name="widget_surface">#0F0F12</color>
+    <color name="widget_card">#18181D</color>
+    <color name="widget_card_high">#23232A</color>
+    <color name="widget_primary">#F4F4F5</color>
+    <color name="widget_primary_container">#27272C</color>
+    <color name="widget_on_primary">#111113</color>
+    <color name="widget_on_primary_container">#F4F4F5</color>
+    <color name="widget_text_primary">#F4F4F5</color>
+    <color name="widget_text_secondary">#A1A1AA</color>
+    <color name="widget_overdue">#F87171</color>
+    <color name="widget_overdue_container">#3B1818</color>
+    <color name="widget_divider">#2A2A32</color>
+</resources>
