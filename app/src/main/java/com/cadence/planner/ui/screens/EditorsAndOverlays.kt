@@ -423,9 +423,9 @@ fun TaskDetailOverlay(
                     modifier = Modifier.padding(24.dp),
                     verticalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
-                    Row(
+                    FlowRow(
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalAlignment = Alignment.CenterVertically,
+                        verticalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
                         Pill(
                             text = if (task.isCompleted) "Completed" else ScheduleEngine.formatCountdown(task.dueEpochMillis, state.nowMillis),
@@ -434,7 +434,24 @@ fun TaskDetailOverlay(
                                 overdue -> statusColors.overdue
                                 else -> MaterialTheme.colorScheme.primary
                             },
-                            contentColor = Color.White,
+                            contentColor = when {
+                                task.isCompleted -> statusColors.onSuccess
+                                overdue -> statusColors.onOverdue
+                                else -> MaterialTheme.colorScheme.onPrimary
+                            },
+                        )
+                        Pill(
+                            text = task.activityType.label,
+                            containerColor = if (task.activityType.isExamLike) {
+                                statusColors.examEventContainer
+                            } else {
+                                statusColors.assignmentEventContainer
+                            },
+                            contentColor = if (task.activityType.isExamLike) {
+                                statusColors.onExamEventContainer
+                            } else {
+                                statusColors.onAssignmentEventContainer
+                            },
                         )
                         Pill(text = "${task.priority.label} priority")
                     }

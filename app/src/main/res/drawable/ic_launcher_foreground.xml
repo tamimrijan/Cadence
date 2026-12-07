@@ -3,38 +3,33 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- White rounded calendar body -->
+    <!-- Student circular head -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M30,30 L78,30 C81.87,30 85,33.13 85,37 L85,75 C85,78.87 81.87,82 78,82 L30,82 C26.13,82 23,78.87 23,75 L23,37 C23,33.13 26.13,30 30,30 Z" />
-    <!-- Dark Obsidian calendar header -->
-    <path
-        android:fillColor="#18181B"
-        android:pathData="M30,30 L78,30 C81.87,30 85,33.13 85,37 L85,44 L23,44 L23,37 C23,33.13 26.13,30 30,30 Z" />
-    <!-- Two clean top binding pill tabs -->
-    <path
-        android:fillColor="#A1A1AA"
-        android:pathData="M38,24 L40,24 C41.66,24 43,25.34 43,27 L43,34 C43,35.66 41.66,37 40,37 L38,37 C36.34,37 35,35.66 35,34 L35,27 C35,25.34 36.34,24 38,24 Z" />
-    <path
-        android:fillColor="#A1A1AA"
-        android:pathData="M68,24 L70,24 C71.66,24 73,25.34 73,27 L73,34 C73,35.66 71.66,37 70,37 L68,37 C66.34,37 65,35.66 65,34 L65,27 C65,25.34 66.34,24 68,24 Z" />
+        android:fillColor="#141416"
+        android:pathData="M45,42 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
 
-    <!-- Row 1 grid cells (4 cells offset right like Logo #2) -->
-    <path android:fillColor="#E4E4E0" android:pathData="M42,50 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M52,50 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M62,50 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M72,50 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
+    <!-- Sweeping obsidian torso / shoulder silhouette -->
+    <path
+        android:fillColor="#141416"
+        android:pathData="M29,76 L29,63 C29,56.5 32.5,52.5 36.5,52.5 C42.5,52.5 52,58.5 52,69 L52,76 Z" />
 
-    <!-- Row 2 grid cells (3 light + Amber deadline + Obsidian deadline) -->
-    <path android:fillColor="#E4E4E0" android:pathData="M32,60 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M42,60 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M52,60 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#D97706" android:pathData="M62,60 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#18181B" android:pathData="M72,60 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
+    <!-- Tilted tablet / book outer frame -->
+    <path
+        android:fillColor="#141416"
+        android:pathData="M62.5,52 L77.5,58 L69,73.5 L54,67.5 Z" />
 
-    <!-- Row 3 grid cells -->
-    <path android:fillColor="#E4E4E0" android:pathData="M32,70 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M42,70 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M52,70 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
-    <path android:fillColor="#E4E4E0" android:pathData="M62,70 h6 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-6 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
+    <!-- Tablet / book crisp white inner screen -->
+    <path
+        android:fillColor="#F8F8F6"
+        android:pathData="M64.2,55.2 L73.8,59.1 L67.6,70.4 L58,66.5 Z" />
+
+    <!-- Minimal hand / base holding the tablet -->
+    <path
+        android:fillColor="#141416"
+        android:pathData="M54,76 L62.5,71.2 L67.5,73.2 L72.5,64.5 C74,66.2 74,69.5 72.5,72.2 C71,74.8 68.5,76 65.5,76 Z" />
+
+    <!-- Emerald focus / milestone dot -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M71.5,48.5 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
 </vector>

@@ -176,6 +176,7 @@ fun CalendarScreen(
                         )
                     } else {
                         SegmentedGroup {
+                            val statusColors = LocalStatusColors.current
                             daySessions.forEachIndexed { idx, session ->
                                 val course = state.coursesById[session.courseId]
                                 ListRow(
@@ -191,7 +192,14 @@ fun CalendarScreen(
                                             modifier = Modifier
                                                 .size(12.dp)
                                                 .clip(CircleShape)
-                                                .background(Color(course?.colorArgb ?: 0xFF006A65L)),
+                                                .background(Color(course?.colorArgb ?: 0xFF0D9488L)),
+                                        )
+                                    },
+                                    trailing = {
+                                        Pill(
+                                            text = "Class",
+                                            containerColor = statusColors.classEventContainer,
+                                            contentColor = statusColors.onClassEventContainer,
                                         )
                                     },
                                     onClick = { course?.let { onOpenCourse(it.id) } },
@@ -529,7 +537,9 @@ private fun MonthCalendarCard(
                                                 Modifier
                                                     .size(5.dp)
                                                     .clip(CircleShape)
-                                                    .background(if (isSelected) Color.White else statusColors.overdue),
+                                                    .background(
+                                                        if (isSelected) statusColors.examEventOnSelected else statusColors.examEvent,
+                                                    ),
                                             )
                                         }
                                         if (hasTask) {
@@ -537,7 +547,9 @@ private fun MonthCalendarCard(
                                                 Modifier
                                                     .size(5.dp)
                                                     .clip(CircleShape)
-                                                    .background(if (isSelected) Color.White.copy(alpha = 0.85f) else MaterialTheme.colorScheme.primary),
+                                                    .background(
+                                                        if (isSelected) statusColors.assignmentEventOnSelected else statusColors.assignmentEvent,
+                                                    ),
                                             )
                                         }
                                         if (hasClass) {
@@ -545,7 +557,9 @@ private fun MonthCalendarCard(
                                                 Modifier
                                                     .size(5.dp)
                                                     .clip(CircleShape)
-                                                    .background(if (isSelected) Color.White.copy(alpha = 0.65f) else MaterialTheme.colorScheme.secondary),
+                                                    .background(
+                                                        if (isSelected) statusColors.classEventOnSelected else statusColors.classEvent,
+                                                    ),
                                             )
                                         }
                                     }
@@ -559,12 +573,12 @@ private fun MonthCalendarCard(
             // Compact Legend
             Row(
                 modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
-                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                horizontalArrangement = Arrangement.spacedBy(16.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                LegendDot(statusColors.overdue, "Exam/Quiz")
-                LegendDot(MaterialTheme.colorScheme.primary, "Assignment")
-                LegendDot(MaterialTheme.colorScheme.secondary, "Class")
+                LegendDot(statusColors.examEvent, "Exam/Quiz")
+                LegendDot(statusColors.assignmentEvent, "Assignment")
+                LegendDot(statusColors.classEvent, "Class")
             }
         }
     }

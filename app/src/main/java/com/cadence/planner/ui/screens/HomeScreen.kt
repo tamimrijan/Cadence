@@ -500,7 +500,7 @@ private fun NextUpHeroCard(
     val cardColor = if (overdue) statusColors.overdueContainer else MaterialTheme.colorScheme.primaryContainer
     val onCardColor = if (overdue) statusColors.onOverdueContainer else MaterialTheme.colorScheme.onPrimaryContainer
     val badgeBg = if (overdue) statusColors.overdue else MaterialTheme.colorScheme.primary
-    val onBadge = if (overdue) Color.White else MaterialTheme.colorScheme.onPrimary
+    val onBadge = if (overdue) statusColors.onOverdue else MaterialTheme.colorScheme.onPrimary
 
     Surface(
         shape = RoundedCornerShape(28.dp),
@@ -674,8 +674,8 @@ private fun TodayClassRow(
             if (isOngoing) {
                 Pill(
                     text = "Now",
-                    containerColor = MaterialTheme.colorScheme.primary,
-                    contentColor = MaterialTheme.colorScheme.onPrimary,
+                    containerColor = LocalStatusColors.current.classEventContainer,
+                    contentColor = LocalStatusColors.current.onClassEventContainer,
                 )
             }
         },
@@ -731,10 +731,20 @@ fun DashboardTaskRow(
                     contentColor = statusColors.onSuccessContainer,
                 )
             } else {
+                val pillContainer = when {
+                    overdue -> statusColors.overdueContainer
+                    task.activityType.isExamLike -> statusColors.examEventContainer
+                    else -> statusColors.assignmentEventContainer
+                }
+                val pillContent = when {
+                    overdue -> statusColors.onOverdueContainer
+                    task.activityType.isExamLike -> statusColors.onExamEventContainer
+                    else -> statusColors.onAssignmentEventContainer
+                }
                 Pill(
                     text = ScheduleEngine.formatCountdown(task.dueEpochMillis, nowMillis),
-                    containerColor = if (overdue) statusColors.overdueContainer else MaterialTheme.colorScheme.secondaryContainer,
-                    contentColor = if (overdue) statusColors.onOverdueContainer else MaterialTheme.colorScheme.onSecondaryContainer,
+                    containerColor = pillContainer,
+                    contentColor = pillContent,
                 )
             }
         },

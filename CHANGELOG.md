@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.2 (2026-12-07)
+- Added distinct, theme-aware event category colors across Calendar date dots, legend, class rows, task cards, and detail pills: soft coral-red for Exams and Quizzes, professional blue for Assignments, and fresh emerald-teal for Classes.
+- Fixed dark mode contrast bugs where selected calendar date indicators were invisible (white dots on light ivory selected tile) and status pills in Task Detail and Next Up used white text on light dark-mode surfaces.
+
+## 1.3.1 (2026-12-07)
+- Updated the Cadence app icon, About screen logo, and GitHub README logo to the minimalist Ivory Reader design (obsidian student silhouette with tilted book/tablet and emerald accent dot on warm white).
+
 ## 1.3.0 (2026-12-07)
 - Fixed edge-to-edge Android keyboard (IME) handling on all editors (`CourseEditorOverlay`, `TaskEditorOverlay`, `ClassSessionEditorOverlay`, `GlobalSearchOverlay`) using `navigationBarsPadding()`, `imePadding()`, `verticalScroll`, and `BringIntoViewRequester` so focused fields and save buttons stay visible and scrollable above the keyboard.
 - Added Material 3 Expressive spring motion across overlay open/close transitions, directional bottom navigation tab transitions, `FloatingNav` label/icon animations, animated color swatches, animated class session add/remove, interactive pill press/selection springs, and `animateItem` list transitions.

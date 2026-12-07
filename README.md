@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/tamimrijan/Cadence/releases/latest">
-    <img src="https://img.shields.io/badge/Download_APK-v1.3.0-18181B?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download_APK-v1.3.2-18181B?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
   &nbsp;
   <a href="https://github.com/tamimrijan/Cadence/releases">

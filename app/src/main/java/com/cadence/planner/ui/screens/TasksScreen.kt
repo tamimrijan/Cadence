@@ -555,12 +555,18 @@ private fun ProfessionalTaskCard(
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
-                Text(
+                Pill(
                     text = task.activityType.label,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 1,
-                    softWrap = false,
+                    containerColor = if (task.activityType.isExamLike) {
+                        statusColors.examEventContainer
+                    } else {
+                        statusColors.assignmentEventContainer
+                    },
+                    contentColor = if (task.activityType.isExamLike) {
+                        statusColors.onExamEventContainer
+                    } else {
+                        statusColors.onAssignmentEventContainer
+                    },
                 )
                 if (!task.isCompleted && (task.priority == Priority.HIGH || task.priority == Priority.URGENT)) {
                     Text(
@@ -604,10 +610,20 @@ private fun ProfessionalTaskCard(
                         contentColor = statusColors.onSuccessContainer,
                     )
                 } else {
+                    val pillContainer = when {
+                        overdue -> statusColors.overdueContainer
+                        task.activityType.isExamLike -> statusColors.examEventContainer
+                        else -> statusColors.assignmentEventContainer
+                    }
+                    val pillContent = when {
+                        overdue -> statusColors.onOverdueContainer
+                        task.activityType.isExamLike -> statusColors.onExamEventContainer
+                        else -> statusColors.onAssignmentEventContainer
+                    }
                     Pill(
                         text = ScheduleEngine.formatCountdown(task.dueEpochMillis, nowMillis),
-                        containerColor = if (overdue) statusColors.overdueContainer else MaterialTheme.colorScheme.secondaryContainer,
-                        contentColor = if (overdue) statusColors.onOverdueContainer else MaterialTheme.colorScheme.onSecondaryContainer,
+                        containerColor = pillContainer,
+                        contentColor = pillContent,
                     )
                 }
             }
