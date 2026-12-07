@@ -1,20 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 48 48" fill="none">
-  <rect x="2" y="2" width="44" height="44" rx="11" fill="#ECECE8"/>
-  <rect x="7" y="12" width="34" height="28" rx="4" fill="#FFFFFF"/>
-  <path d="M11 12H37C39.21 12 41 13.79 41 16V19H7V16C7 13.79 8.79 12 11 12Z" fill="#18181B"/>
-  <rect x="13.5" y="8.5" width="5" height="7.5" rx="2" fill="#A1A1AA"/>
-  <rect x="29.5" y="8.5" width="5" height="7.5" rx="2" fill="#A1A1AA"/>
-  <rect x="16" y="22" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="22" y="22" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="28" y="22" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="34" y="22" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="10" y="27.5" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="16" y="27.5" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="22" y="27.5" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="28" y="27.5" width="5.5" height="4.5" rx="1" fill="#D97706"/>
-  <rect x="34" y="27.5" width="5.5" height="4.5" rx="1" fill="#18181B"/>
-  <rect x="10" y="33" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="16" y="33" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="22" y="33" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
-  <rect x="28" y="33" width="5.5" height="4.5" rx="1" fill="#E4E4E0"/>
+  <rect x="2" y="2" width="44" height="44" rx="11" fill="#F8F8F6" stroke="#E4E4E0" stroke-width="1"/>
+  <circle cx="19.5" cy="17.5" r="6.5" fill="#141416"/>
+  <path d="M9.5 38V30C9.5 26.2 11.6 23.8 14 23.8C17.8 23.8 23.5 27.5 23.5 33.8V38H9.5Z" fill="#141416"/>
+  <path d="M30 23.5L39 27.2L33.8 36.5L24.8 32.8L30 23.5Z" fill="#141416"/>
+  <path d="M31 25.5L36.8 27.9L33 34.6L27.2 32.2L31 25.5Z" fill="#F8F8F6"/>
+  <path d="M24.8 38L30 35.1L33 36.3L36 31.1C36.9 32.2 36.9 34.1 36 35.7C35.1 37.3 33.6 38 31.8 38H24.8Z" fill="#141416"/>
+  <circle cx="35.5" cy="21.2" r="2.2" fill="#22C55E"/>
 </svg>
